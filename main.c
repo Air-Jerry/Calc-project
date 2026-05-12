@@ -24,7 +24,7 @@ int divide(int a, int b) {
 int main() {
     int x = 10, y = 5;
     printf("计算结果: %d + %d = %d\n", x, y, add(x, y));
-    printf("%d - %d = %d\n", x, y, subtract(x, y));
+    printf("计算结果：%d - %d = %d\n", x, y, subtract(x, y));
     printf("%d * %d = %d\n", x, y, multiply(x, y));
     printf("%d / %d = %d\n", x, y, divide(x, y));
     return 0;
